@@ -164,7 +164,7 @@ runs:
     - name: Rechunk
       id: rechunk
       if: ${{ inputs.rechunk == 'true' }}
-      uses: rsturla/eternal-main/.github/actions/rechunk@2aacfd64bf1266b39e1b9e15d09373dfdfd3174b # main
+      uses: rsturla/eternal-main/.github/actions/rechunk@f10ed8985aa39678f478f1ebd2f4b6668c3a5647 # main
       with:
         ref: ${{ inputs.image-name }}:${{ inputs.image-tag }}
         prev-ref: ${{ inputs.rechunk-rev-ref }}
